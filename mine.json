@@ -1,0 +1,42 @@
+{
+    "name": "xjlldw/minestorage",
+    "version": "1.0.0",
+    "type": "mixed",
+    "description": "多厂商云存储插件，支持腾讯云 COS、阿里云 OSS 与七牛云的账号、存储桶和默认策略管理",
+    "author": [
+        {
+            "name": "xjlldw"
+        }
+    ],
+    "keywords": [
+        "mineadmin",
+        "plugin",
+        "storage",
+        "oss",
+        "cos",
+        "qiniu",
+        "upload"
+    ],
+    "homepage": "https://github.com/ohmangocat/minestorage",
+    "license": "MIT",
+    "require": [
+        "xjlldw/setting-center"
+    ],
+    "composer": {
+        "require": {
+            "hyperf/flysystem-oss": "^1.4",
+            "overtrue/flysystem-cos": "^5.0",
+            "overtrue/flysystem-qiniu": "^3.0"
+        },
+        "psr-4": {
+            "Plugin\\Xjlldw\\Minestorage\\": "src"
+        },
+        "installScript": "Plugin\\Xjlldw\\Minestorage\\InstallScript",
+        "uninstallScript": "Plugin\\Xjlldw\\Minestorage\\UninstallScript",
+        "config": "Plugin\\Xjlldw\\Minestorage\\ConfigProvider"
+    },
+    "package": {
+        "dependencies": {}
+    },
+    "homePage": "https://github.com/ohmangocat/minestorage"
+}
